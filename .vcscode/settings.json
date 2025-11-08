@@ -1,0 +1,6 @@
+{
+    "intelephense.environment.includePaths": [
+        "c:/laragon/www/penjualan/application/core",
+        "c:/laragon/www/penjualan/system"
+    ]
+}
